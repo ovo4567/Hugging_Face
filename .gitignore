@@ -1,0 +1,55 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+myvenv/
+python_12_venv/
+*.venv/
+.venv/
+
+# --- macOS ---
+.DS_Store
+*/.DS_Store
+
+# --- Model artifacts & weights ---
+*.safetensors
+*.bin
+*.pt
+model.safetensors
+config.json
+tokenizer.json
+
+# --- Datasets & raw data ---
+*.jsonl
+*.tsv
+*.csv
+*.zip
+datasets-issues.jsonl
+drug-reviews/
+drug-reviews-*.jsonl
+drugsCom*.tsv
+drugsCom*.zip
+wikitext-2.txt
+
+# --- Training outputs ---
+my_awesome_model/
+my_awesome_billsum_model/
+test-trainer/
+sft_output/
+final_lora_adapter/
+
+# --- Experiment tracking ---
+wandb/
+
+# --- Generated tokenizers ---
+code-search-net-tokenizer/
+
+# --- External/unrelated projects ---
+llama.cpp/
+EPUB\ file/
+
+# --- IDE/editor ---
+.vscode/
+.idea/
+*.swp
+*.swo
